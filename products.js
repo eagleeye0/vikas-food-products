@@ -22,8 +22,8 @@ const products = [
     "height": 860,
     "catalogPage": 1,
     "cut": "images/pack/nimbu-hazam-pouch.webp",
-    "cw": 760,
-    "ch": 503
+    "cw": 450,
+    "ch": 780
   },
   {
     "brand": "Vikas G",
@@ -48,8 +48,8 @@ const products = [
     "height": 860,
     "catalogPage": 1,
     "cut": "images/pack/anardana-pouch.webp",
-    "cw": 760,
-    "ch": 532
+    "cw": 493,
+    "ch": 780
   },
   {
     "brand": "Vikas G",
@@ -74,7 +74,7 @@ const products = [
     "height": 860,
     "catalogPage": 1,
     "cut": "images/pack/aam-chachu-pouch.webp",
-    "cw": 623,
+    "cw": 465,
     "ch": 780
   },
   {
@@ -100,8 +100,8 @@ const products = [
     "height": 860,
     "catalogPage": 2,
     "cut": "images/pack/bubble-gum-jar.webp",
-    "cw": 760,
-    "ch": 668
+    "cw": 378,
+    "ch": 780
   },
   {
     "brand": "Vikas G",
@@ -126,8 +126,8 @@ const products = [
     "height": 860,
     "catalogPage": 2,
     "cut": "images/pack/mast-tattoos-jar.webp",
-    "cw": 471,
-    "ch": 556
+    "cw": 674,
+    "ch": 780
   },
   {
     "brand": "Vikas G",
@@ -152,8 +152,8 @@ const products = [
     "height": 860,
     "catalogPage": 2,
     "cut": "images/pack/big-bazoka-jar.webp",
-    "cw": 760,
-    "ch": 650
+    "cw": 580,
+    "ch": 780
   },
   {
     "brand": "Vikas G",
@@ -256,8 +256,8 @@ const products = [
     "height": 860,
     "catalogPage": 4,
     "cut": "images/pack/choco-beans-pouch.webp",
-    "cw": 647,
-    "ch": 665
+    "cw": 650,
+    "ch": 780
   },
   {
     "brand": "Vikas G",
@@ -372,7 +372,7 @@ const products = [
     "height": 860,
     "catalogPage": 5,
     "cut": "images/pack/tennis-ball-jar.webp",
-    "cw": 406,
+    "cw": 453,
     "ch": 780
   },
   {
@@ -562,8 +562,8 @@ const products = [
     "height": 860,
     "catalogPage": 8,
     "cut": "images/pack/aam-katli-packet-20.webp",
-    "cw": 524,
-    "ch": 589
+    "cw": 760,
+    "ch": 774
   },
   {
     "brand": "Vikas G",
@@ -666,8 +666,8 @@ const products = [
     "height": 860,
     "catalogPage": 9,
     "cut": "images/pack/kala-khatta-pouch.webp",
-    "cw": 740,
-    "ch": 437
+    "cw": 760,
+    "ch": 421
   },
   {
     "brand": "Vikas G",
